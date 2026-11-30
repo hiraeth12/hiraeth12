@@ -151,7 +151,7 @@
 
 <div align="center">
     
-  ![Alt text](https://spotify-recently-played-readme.vercel.app/api?user=31vxakhzeccqoj2imgr74kkcb4f4)
+  ![Spotify recently played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31vxakhzeccqoj2imgr74kkcb4f4)
 
 </div>
 
